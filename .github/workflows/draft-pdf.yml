@@ -1,11 +1,4 @@
 name: Draft PDF
-on:
-  push:
-    paths:
-    - docs/paper/**
-    - .github/workflows/draft-pdf.yml
-  workflow_dispatch:
-
 jobs:
   paper:
     runs-on: ubuntu-latest
@@ -23,3 +16,9 @@ jobs:
       with:
         name: paper
         path: docs/paper/paper.pdf
+'on':
+  push:
+    paths:
+    - docs/paper/**
+    - .github/workflows/draft-pdf.yml
+  workflow_dispatch: null
